@@ -1,0 +1,521 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.lip{
+    text-align: center;
+    padding: 10px;
+    background-image: linear-gradient(to right , rgb(22, 120, 91) , rgb(63, 199, 100));
+    width: 100%;
+    
+    
+}
+.lip h2{
+    font-size: 18px;
+    color: white;
+}
+.Header-section nav ul{
+    list-style: none;
+    display: flex;
+}
+.Header-section{
+    display: flex;
+    width: 100%;
+    height: 10vh;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+}
+img{
+    height: 13vh;
+    width: 13%;
+}
+
+   
+
+ .pull{
+    margin: 25px;
+}
+.Header-section nav ul li{
+    margin: 15px;
+}
+.Header-section nav ul li a{
+    position: relative;
+text-decoration: none;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: black;
+}
+.clerk{
+    background-image: linear-gradient(to right , rgb(22, 120, 91) , rgb(63, 199, 100));
+    width: 100%;
+    height: 60vh;
+   text-align: center;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+.clerk h1{
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    padding-top: 150px;
+    
+}
+.mapex{
+    display: flex;
+    padding: 0px 60px;
+    position: absolute;
+}
+.mapex h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+.clerk p{
+    color: white;
+   
+    padding-top: 10px;
+}
+.clerk button{
+    height: 8vh;
+    width: 8%;
+    background-color: rgb(124, 192, 65);
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    
+}
+.tip{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding:0 60px ;
+    text-align: center;
+    margin-top: 100px;
+    
+}
+.drill{
+    width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+    
+    
+}
+.drill:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.rod{
+  
+    color: white;
+    height: 170px;
+    width: 120px;
+}
+.thank{
+    width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+    transition: 0.5s all ease ;
+}
+
+.thank:hover{
+   box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+  
+}
+.plank{
+    color: white;
+    height: 170px;
+    width: 120px;
+}
+.you{
+    width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    border: 5px solid rgb(244, 241, 241);
+    transition: 0.2s ease-out;
+     
+}
+.you:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.nail{
+     color: white;
+    height: 170px;
+    width: 120px;
+}
+.very{
+     width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+}
+.very:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.hammer{
+      color: white;
+    height: 170px;
+    width: 120px;
+}
+.much{
+     width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+}
+.much:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.bar{
+     color: white;
+    height: 170px;
+    width: 120px;
+}
+.sir{
+     width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+}
+.sir:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.saw{
+     color: white;
+    height: 170px;
+    width: 120px;
+}
+.cymbal1{
+     width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+}
+.cymbal1:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.cymbal2:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+
+.sabian{
+    color: white;
+    height: 170px;
+    width: 120px;
+}
+.cymbal2{
+     width: 300px;
+    height: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    transition: 0.2s ease-out;
+    border: 5px solid rgb(244, 241, 241);
+}
+.cymbal2:hover{
+    box-shadow: 2px 2px 8px 3px  rgba(14, 13, 13, 0.186);
+}
+.standard{
+     color: white;
+    height: 170px;
+    width: 120px;
+}
+.hoop{
+    display: flex;
+    padding: 0px 200px;
+    margin-top: 100px;
+    
+    
+
+}
+.paiste{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    height: 40vh;
+    width: 50%;
+    border-radius: 4px;
+    padding: 50px;
+
+}
+.hunds{
+    
+}
+.hunds a{
+    text-decoration: none;
+    color: rgb(29, 98, 139);
+}
+.hunds h1{
+    padding: 60px;
+}
+.hunds h4{
+    padding: 5px;
+    font-size: 15px;
+    font-weight: lighter;
+    margin-left: 20px;
+    text-align: center;
+}
+.hunds p{
+    padding: 40px;
+    font-size: 15px;
+    margin-left: 0px;
+}
+
+.tama{
+    margin-top: 80px;
+}
+.tama img{
+    padding: 20px;
+    margin-left: 690px;
+    
+}
+.tama h2{
+    display: flex;
+    color: rgb(86, 141, 73);
+    justify-content: center;
+
+}
+.pearl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.pearl a{
+    text-decoration: none;
+    color: rgb(46, 115, 185);
+    font-weight: lighter;
+    padding: 0px 20px;
+    font-size: 16px;
+}
+.pearl h3{
+    padding: 0px 20px;
+}
+.pearl img{
+    border-radius: 100%;
+    height: 50px;
+    width: 50px;
+    
+}
+
+.drop{
+    position: relative;
+}
+.down{
+    position: absolute;
+    background-color: white;
+    display: none;
+    color: black;
+    width: 180%;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 10px;
+
+
+}
+
+.drop:hover .down{
+    display: block;
+}
+
+.lo:hover{
+    color: rgb(131, 231, 95);
+}
+.la:hover{
+    color: rgb(131, 231, 95);
+}
+.bv:hover{
+    color: rgb(131, 231, 95);
+}
+.ba:hover{
+    color: rgb(131, 231, 95);
+}
+.bo:hover{
+    color: rgb(131, 231, 95);
+}
+.bu:hover{
+    color: rgb(131, 231, 95);
+}
+.po:hover{
+    color: rgb(131, 231, 95);
+}
+.pu:hover{
+    color: rgb(131, 231, 95);
+}
+.pa:hover{
+    color: rgb(131, 231, 95);
+}
+.drop1{
+    position: relative;
+}
+.kaz{
+    position: absolute;
+    background-color: white;
+    display: none;
+    color: black;
+    width: 450%;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.drop1:hover .kaz{
+    display: block;
+}
+.aa:hover{
+    color: rgb(131, 231, 95);
+}
+.bb:hover{
+    color: rgb(131, 231, 95);
+}
+.cc:hover{
+    color: rgb(131, 231, 95);
+}
+.dd:hover{
+    color: rgb(131, 231, 95);
+}
+.ee:hover{
+    color: rgb(131, 231, 95);
+}
+.drop2:hover .aaron{
+    display: block;
+}
+.aaron{
+    position: absolute;
+    background-color: white;
+    display: none;
+    color: black;
+    width: 15%;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.ff:hover{
+    color: rgb(131, 231, 95);
+}
+.spears{
+    position: absolute;
+    background-color: white;
+    display: none;
+    color: black;
+    width: 10%;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.drop3:hover .spears{
+    display: block;
+}
+.gg:hover{
+    color: rgb(131, 231, 95);
+}
+.eric{
+    position: absolute;
+    background-color: white;
+    display: none;
+    color: black;
+    width: 10%;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.drop4:hover .eric{
+    display: block;
+}
+.tt:hover{
+    color: rgb(131, 231, 95);
+}
+
+
+
+
+
+
+
+
+
+
+.dw{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+    margin-top: 150px;
+}
+
+.zildjian a{
+    text-decoration: none;
+    color: rgb(73, 114, 148);;
+    bottom: -10px;
+    transform: translateX(-50%);
+}
+
+.zildjian a:hover{
+  
+    border-bottom: 1px solid rgb(44, 87, 155);
+
+}
+.varus a{
+    text-decoration: none;
+    color: rgb(73, 114, 148);
+    transition: 5s  ease;
+    position: relative;
+
+}
+.varus a::before{
+    content: "";
+    border-bottom:2px solid blue ;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    transition: all 3s ease;
+}
+.varus a:hover::before{
+    width: 100%;
+}
+.drumeo a{
+    text-decoration: none;
+    color: rgb(73, 114, 148);
+}
+.elenu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+    margin-top: 100px;
+}
+.shaggi h5{
+    font-weight: lighter;
+}
+.clown button{
+    height: 6.5vh;
+    width: 45%;
+}
+.clown{
+    margin: 5px;
+}
